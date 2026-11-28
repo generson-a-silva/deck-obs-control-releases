@@ -3,7 +3,7 @@
 [![Versão mais recente](https://img.shields.io/github/v/release/generson-a-silva/deck-obs-control-releases?label=vers%C3%A3o&color=2563eb)](https://github.com/generson-a-silva/deck-obs-control-releases/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/generson-a-silva/deck-obs-control-releases/total?label=downloads)](https://github.com/generson-a-silva/deck-obs-control-releases/releases)
 ![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-0078d4)
-![Linux](https://img.shields.io/badge/Linux-.deb%20%7C%20.rpm%20%7C%20AppImage-f9a825)
+![Linux](https://img.shields.io/badge/Linux-.deb%20%7C%20.rpm%20%7C%20Flatpak%20%7C%20AppImage-f9a825)
 
 **Deck de botões e painel de controle do OBS Studio, no computador e no celular.**
 
@@ -58,14 +58,14 @@ Este repositório guarda só os instaladores e as notas de cada versão. O códi
 
 ## Compatibilidade
 
-|                         | Requisito                                                                                                                          |
-| ----------------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
-| **Windows**             | Windows 10 ou 11, 64 bits (x64)                                                                                                    |
-| **Linux**               | Distribuição atual de 64 bits (x64), como Ubuntu 22.04+, Debian 12+, Fedora, Linux Mint, Arch e derivadas (.deb, .rpm ou AppImage) |
-| **macOS**               | Ainda não disponível                                                                                                               |
-| **OBS Studio**          | Versão 28 ou mais nova, que já traz o obs-websocket 5                                                                              |
-| **Celulares e tablets** | Android, iPhone e iPad com um navegador atual (Chrome, Safari, Firefox, Edge), na mesma rede do computador                         |
-| **Rede**                | Wi-Fi ou cabo, com IPv4 ou IPv6. Não precisa de internet para usar                                                                 |
+|                         | Requisito                                                                                                                                   |
+| ----------------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Windows**             | Windows 10 ou 11, 64 bits (x64)                                                                                                             |
+| **Linux**               | Distribuição atual de 64 bits (x64), como Ubuntu 22.04+, Debian 12+, Fedora, Linux Mint, Arch e derivadas (.deb, .rpm, Flatpak ou AppImage) |
+| **macOS**               | Ainda não disponível                                                                                                                        |
+| **OBS Studio**          | Versão 28 ou mais nova, que já traz o obs-websocket 5                                                                                       |
+| **Celulares e tablets** | Android, iPhone e iPad com um navegador atual (Chrome, Safari, Firefox, Edge), na mesma rede do computador                                  |
+| **Rede**                | Wi-Fi ou cabo, com IPv4 ou IPv6. Não precisa de internet para usar                                                                          |
 
 O OBS pode estar no mesmo computador ou em outro da mesma rede.
 
@@ -95,6 +95,14 @@ sudo zypper install ./deck-obs-control-*.x86_64.rpm   # openSUSE
 ```
 
 O app aparece no menu de aplicativos. As versões novas se instalam pelo próprio app, que pede a senha do computador.
+
+**Flatpak (qualquer distribuição com Flatpak):** baixe o `Deck-Obs-Control-X.Y.Z.flatpak` e abra pela loja de aplicativos (clique duas vezes no arquivo) ou no terminal:
+
+```bash
+flatpak install --user Deck-Obs-Control-*.flatpak
+```
+
+Se o Flatpak pedir, deixe adicionar o Flathub, de onde vem a base do app. O app avisa quando sair versão nova; para atualizar, instale o arquivo da versão nova do mesmo jeito (os dados continuam).
 
 **Outras distribuições (AppImage):** baixe o `Deck-Obs-Control-X.Y.Z.AppImage`, dê permissão de execução (botão direito → Propriedades → Permitir executar, ou `chmod +x Deck-Obs-Control-*.AppImage` no terminal) e abra o arquivo. Se ele não abrir, instale o FUSE (`sudo apt install libfuse2` no Ubuntu e no Debian). Para as atualizações automáticas funcionarem, abra sempre o app pelo próprio arquivo AppImage.
 
