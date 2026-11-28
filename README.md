@@ -11,6 +11,8 @@ Com o Deck Obs Control, você troca cenas, liga e desliga fontes, controla o áu
 
 > **[⬇ Baixar a versão mais recente](https://github.com/generson-a-silva/deck-obs-control-releases/releases/latest)**
 
+![Deck de botões do Deck Obs Control, com cenas, transmissão, gravação, slider de volume e medidor de áudio](screenshots/deck.png)
+
 Este repositório guarda só os instaladores e as notas de cada versão. O código-fonte não é público.
 
 ---
@@ -55,6 +57,27 @@ Este repositório guarda só os instaladores e as notas de cada versão. O códi
 - Identidade visual com nome, logotipo e cor da sua igreja ou do seu canal.
 - Abre junto com o sistema e pode ficar só na bandeja, com os celulares e os atalhos funcionando.
 - Atualizações automáticas, que nunca reiniciam o app no meio de uma transmissão.
+
+## Telas
+
+**Painel do OBS**: transmissão, gravação, cenas com prévia e programa, fontes e mixer de áudio.
+
+![Painel do OBS com transmissão e gravação em andamento, modo estúdio, cenas e mixer de áudio](screenshots/painel.png)
+
+**Overlays**: lower third, placar, contagem regressiva e letreiro na saída do OBS, com prévia no próprio app.
+
+![Tela de overlays com a prévia de um lower third, um placar, uma contagem regressiva e um letreiro](screenshots/overlays.png)
+
+**Editor de botão**: texto com variáveis, ações em sequência, atalho e aparência.
+
+![Editor de botão com o texto, a ação de trocar de cena e as abas de atalho e aparência](screenshots/editor.png)
+
+**No tablet e no celular**: o mesmo deck, pelo navegador. No celular em pé, a grade se vira para os botões ficarem maiores.
+
+<p>
+  <img src="screenshots/tablet.png" alt="Deck aberto no navegador de um tablet" width="66%">
+  <img src="screenshots/celular.png" alt="Deck aberto no navegador de um celular em pé, com a grade virada" width="28%">
+</p>
 
 ## Compatibilidade
 
